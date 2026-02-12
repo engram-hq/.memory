@@ -5,6 +5,13 @@ repo: releases
 goal: Build live demo on landing page with real GitHub data
 type: session
 model: claude-opus-4-6
+input_tokens: 48704
+output_tokens: 6327
+cache_read_tokens: 23628203
+cache_creation_tokens: 1663789
+cost_usd: 28.85
+api_calls: 254
+cost_note: "equivalent API cost (Max plan)"
 ---
 
 # Session: Live Demo with Real Data

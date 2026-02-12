@@ -5,6 +5,7 @@ repo: engram-web
 goal: Scaffold the entire Engram platform from zero to 6 repos with CI
 type: session
 model: claude-opus-4-6
+cost_note: "shared session with multi-node-raft; see that memory for cost data"
 ---
 
 # Session: Engram Platform Scaffold

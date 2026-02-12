@@ -5,6 +5,13 @@ repo: engram-web, engram-ios
 goal: Make both web and iOS apps deployment-ready for real users
 type: session
 model: claude-opus-4-6
+input_tokens: 5444
+output_tokens: 54407
+cache_read_tokens: 43430430
+cache_creation_tokens: 2447556
+cost_usd: 47.58
+api_calls: 457
+cost_note: "equivalent API cost (Max plan)"
 ---
 
 # Session: Production Readiness
