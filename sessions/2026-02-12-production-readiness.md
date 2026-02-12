@@ -4,6 +4,7 @@ org: engram-hq
 repo: engram-web, engram-ios
 goal: Make both web and iOS apps deployment-ready for real users
 type: session
+model: claude-opus-4-6
 ---
 
 # Session: Production Readiness

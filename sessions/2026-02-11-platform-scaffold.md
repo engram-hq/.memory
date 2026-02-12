@@ -4,6 +4,7 @@ org: engram-hq
 repo: engram-web
 goal: Scaffold the entire Engram platform from zero to 6 repos with CI
 type: session
+model: claude-opus-4-6
 ---
 
 # Session: Engram Platform Scaffold

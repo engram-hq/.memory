@@ -4,6 +4,7 @@ org: engram-hq
 repo: releases
 goal: Build live demo on landing page with real GitHub data
 type: session
+model: claude-opus-4-6
 ---
 
 # Session: Live Demo with Real Data
